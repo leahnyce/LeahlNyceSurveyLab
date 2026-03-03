@@ -1,0 +1,7 @@
+{
+  "chart_title": "Genre Popularity (Manual JSON)",
+  "data_points": [
+    {"label": "Pop", "value": 5},
+    {"label": "Lo-fi", "value": 8}
+  ]
+}
